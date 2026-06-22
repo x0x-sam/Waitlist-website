@@ -1,0 +1,222 @@
+ *{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* body{
+  font-family: "Josefin Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 375px;
+  background: linear-gradient( hsl(0, 0%, 100%), to hsl(0, 100%, 98%));
+
+}
+input{
+    appearance: none;
+}
+.logo{
+    display:block;
+    justify-content: left;
+    width:100%;
+    padding: 24px;
+}
+main{
+    margin-left: 24px;
+  margin-right: 24px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    height:auto;
+   max-width:327px;
+   gap:24px;
+   margin-bottom:48px;
+}
+.hero-img{
+    width:100%;
+}
+.text{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap:16px;
+    margin-top: 48px;
+}
+.text h1{
+    font-weight: 300;
+    font-size: 48px;
+    color:hsl(0, 36%, 70%);
+}
+.text h1 strong{
+    color:hsl(0, 6%, 24%);
+}
+.text p{
+    font-size:16px;
+    color:hsl(0, 36%, 70%);
+}
+form{
+    position:relative;
+    width:100%;
+    height:16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+input{
+    padding:16px;
+    border-radius: 50px;
+    border: 1px solid hsl(0, 36%, 70%);
+    color:hsl(0, 36%, 70%);
+    width:100%;
+}
+input:focus{
+    border: 1px solid hsl(0, 22%, 58%);
+}
+
+form button{
+    position:absolute;
+    padding: 16px 32px;
+    background: linear-gradient(135deg,  hsl(0, 80%, 86%),  hsl(0, 74%, 74%));
+    border:none;
+    top:-4px;
+    right:0;
+    height:auto;
+    border-radius: 50px;
+    cursor:pointer;
+}
+form button:active{
+    background: linear-gradient(135deg, hsl(0, 94%, 79%),  hsl(0, 74%, 74%));
+}
+form button:hover{
+    background:linear-gradient(135deg, hsl(0, 94%, 86%),  hsl(0, 74%, 74%));
+}
+.hero-desktop{
+    display:none;
+} */
+
+@media  (min-width: 375px) {
+
+body{
+  font-family: "Josefin Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  display:grid;
+  grid-template-columns: 2fr 1fr;
+  /* grid-template-areas: "sidebar image"; */
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width:100%;
+  background: linear-gradient( 135deg, hsl(0, 0%, 100%), to hsl(0, 100%, 98%));
+}
+ .logo{
+    width:100%;
+    margin-bottom: 56px;
+}
+main{
+  display: flex;
+    flex-direction: column;
+    height:100vh;
+   width:100%;
+   gap:80px;
+   padding-left:350px;
+   padding-right:400px;
+   justify-content: center;
+   align-items: flex-start;
+}
+.text{
+    margin-top:72px;
+}
+.text h1{
+    text-align: left;
+    color:hsl(0, 36%, 70%);
+    font-size: 120px;
+    letter-spacing: 6%;
+    font-weight: 300;
+    margin-bottom:24px;
+}
+.text h1 strong{
+    color:hsl(0, 6%, 24%);
+}
+.text p{
+    color:hsl(0, 36%, 70%);
+    font-size:36px;
+    letter-spacing: 2%;
+    line-height: 40px;
+}
+.hero-img{
+    display:none;
+}
+.for-hero{
+    width:100%;
+    height:100%;
+}
+.for-hero .hero-desktop{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+}
+
+form{
+    position:relative;
+    width:100%;
+}
+input{
+    width:100%;
+    padding:24px 48px;
+    height:96px;
+    border-radius: 96px;
+    font-size: 24px;
+    border: 1px solid hsl(0, 36%, 70%);
+    color:hsl(0, 6%, 24%);
+    margin-bottom: 24px;
+}
+input:active{
+    background-color: white;
+}
+input:focus{
+    border-color: linear-gradient(135deg,  hsl(0, 80%, 86%),  hsl(0, 74%, 74%));
+}
+input :placeholder-shown{
+    color:hsl(0, 6%, 24%);
+}
+
+form button{
+    position:absolute;
+    padding: 24px;
+    height:96px;
+    width:136px;
+    border:none;
+   background: linear-gradient(135deg,  hsl(0, 80%, 86%),  hsl(0, 74%, 74%));
+   border-radius: 50px;
+   right:0px;
+   cursor:pointer;
+}
+form button:hover{
+    background:linear-gradient(135deg,  hsl(0, 95%, 85%),  hsl(0, 81%, 71%));
+}
+form button:active{
+    background:linear-gradient(135deg,  hsl(0, 98%, 80%),  hsl(0, 83%, 71%));
+}
+#output{
+    font-size: 32px;
+    padding-left:48px;
+    color:hsl(0, 93%, 68%);
+}
+#output-positive{
+    font-size: 32px;
+    padding-left:48px;
+    color:hsl(132, 93%, 65%);
+}
+}
+
